@@ -1,0 +1,8 @@
+title: "David Cruz | CS 499 ePortfolio"
+description: "My computer science capstone portfolio and software enhancement artifact."
+theme: minima
+header_pages:
+  - code-review.md
+  - enhancement-one.md
+  - enhancement-two.md
+  - enhancement-three.md
