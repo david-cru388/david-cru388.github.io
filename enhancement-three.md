@@ -27,6 +27,7 @@ This enhancement adds SQLite persistence for rescue animals while keeping storag
 - **Outcome 5:** prepared statements, schema constraints, rollback, plain user-facing errors, and ignoring local database files provide defense in depth.
 
 ## Narrative (as submitted)
+[Download the Milestone Four narrative (Word)](assets/narratives/Milestone_Four_Narrative_David_Cruz.docx)
 
 ### Briefly describe the artifact
 

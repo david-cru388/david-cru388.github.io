@@ -27,6 +27,7 @@ This enhancement adds indexed lookup while retaining the original list repositor
 - **Outcome 4:** used Java Collections, `Comparator`, and JUnit 5 parameterized tests.
 
 ## Narrative (as submitted)
+[Download the Milestone Three narrative (Word)](assets/narratives/Milestone_Three_Narrative_David_Cruz.docx)
 
 ### Briefly describe the artifact
 
