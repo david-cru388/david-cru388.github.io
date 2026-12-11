@@ -3,13 +3,6 @@ layout: page
 title: Home
 ---
 
-Welcome to my CS 499 ePortfolio. This portfolio presents the Grazioso Salvare Rescue Animal System, originally developed for IT-145 and enhanced as my capstone artifact. The pages below introduce the code review and each of the three enhancements.
-
-- [Code Review](code-review.md)
-- [Enhancement One](enhancement-one.md)
-- [Enhancement Two](enhancement-two.md)
-- [Enhancement Three](enhancement-three.md)
-
 # Professional Self-Assessment
 
 I enrolled at Southern New Hampshire University in February 2022 and completed an Associate of Science in Computer Science in April 2024. I started the Bachelor of Science program in September 2024 and am on track to graduate in early 2027. I currently work for Amazon as an IT Support Associate II where I troubleshoot warehouse computer equipment and peripherals, as well as some network infrastructure troubleshooting. During my time at SNHU, my professional goal has shifted from pure software engineering to a more hybrid approach that also includes IT infrastructure and data-center roles that build directly on the warehouse equipment troubleshooting, network troubleshooting, and day to day ticketing work I already perform.
@@ -48,8 +41,17 @@ The quantitative results are straightforward. The codebase grew from 4 files and
 
 The pages that follow present this progression in site order. The Code Review page shows the original application’s functionality and the analysis that identified the improvements that followed.
 
-- Enhancement One: Software Design and Engineering shows how adding validation and tests made the system easier to change and verify, demonstrating outcomes 1, 3, 4, and 5.
+- Enhancement One: Software Design and Engineering shows how separating responsibilities into layers adding validation and tests made the system easier to change and verify, demonstrating outcomes 1, 3, 4, and 5.
 - Enhancement Two: Algorithms and Data Structures shows how replacing linear scans with indexes improved lookup performance while keeping the same interface, demonstrating outcomes 2, 3, and 4.
 - Enhancement Three: Databases shows how persistent storage with constraints and transactions protects data integrity after the program exits, demonstrating outcomes 3, 4, and 5.
 
 Each enhancement page links to both the original and enhanced code on GitHub and includes the narrative. Across the three pages all five course outcomes are covered.
+
+
+# Welcome
+Welcome to my CS 499 ePortfolio. This portfolio presents the Grazioso Salvare Rescue Animal System, originally developed for IT-145 and enhanced as my capstone artifact. The pages below introduce the code review and each of the three enhancements.
+
+- [Code Review](code-review.md)
+- [Enhancement One](enhancement-one.md)
+- [Enhancement Two](enhancement-two.md)
+- [Enhancement Three](enhancement-three.md)
