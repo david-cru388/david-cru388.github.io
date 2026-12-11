@@ -29,7 +29,7 @@ In CS-305 (Software Security) I was tasked with adding a SHA-256 checksum endpoi
 
 ## Professional Values and Goals
 
-Completing the program here at SNHU while working full-time in IT support has shaped what I practice regularly on the job today. These include documenting decisions in code so the next person can follow them, which is the same as documenting work notes when troubleshooting an issue so the next technician can troubleshoot more quickly and efficiently. Testing the code before release so changes do not introduce regressions is the same as testing a solution to a troubleshooting diagnosis before considering it as fixed to prevent future issues from occurring with the equipment. Treating all input as untrusted until it has been validated is similar to how systems at Amazon lock accounts if the password is entered incorrectly to many times, requiring IT intervention to unlock the account and find the root cause as to why the password was entered incorrectly so many times. Those habits combined position me for hybrid roles that combine software practices with infrastructure and data-center work.
+Completing the program here at SNHU while working full-time in IT support has shaped what I practice regularly on the job today. These include documenting decisions in code so the next person can follow them, which is the same as documenting work notes when troubleshooting an issue so the next technician can troubleshoot more quickly and efficiently. Testing the code before release so changes do not introduce regressions is the same as testing a solution to a troubleshooting diagnosis before considering it as fixed to prevent future issues from occurring with the equipment. Treating all input as untrusted until it has been validated is similar to how systems at Amazon lock accounts if the password is entered incorrectly too many times, requiring IT intervention to unlock the account and find the root cause as to why the password was incorrectly entered so many times. Those habits combined position me for hybrid roles that combine software practices with infrastructure and data-center work.
 
 ## How the Artifacts Fit Together
 
@@ -41,7 +41,7 @@ The quantitative results are straightforward. The codebase grew from 4 files and
 
 The pages that follow present this progression in site order. The Code Review page shows the original application’s functionality and the analysis that identified the improvements that followed.
 
-- Enhancement One: Software Design and Engineering shows how separating responsibilities into layers adding validation and tests made the system easier to change and verify, demonstrating outcomes 1, 3, 4, and 5.
+- Enhancement One: Software Design and Engineering shows how separating responsibilities into layers and adding validation and tests made the system easier to change and verify, demonstrating outcomes 1, 3, 4, and 5.
 - Enhancement Two: Algorithms and Data Structures shows how replacing linear scans with indexes improved lookup performance while keeping the same interface, demonstrating outcomes 2, 3, and 4.
 - Enhancement Three: Databases shows how persistent storage with constraints and transactions protects data integrity after the program exits, demonstrating outcomes 3, 4, and 5.
 
