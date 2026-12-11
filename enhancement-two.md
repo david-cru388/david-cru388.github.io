@@ -62,3 +62,4 @@ Working on this enhancement helped me learn and realize some things. Iteration o
 - Added a comment pass after instructor feedback.
 - Kept duplicate detection, a performance benchmark, and an EnumMap report out of scope.
 - The test suite now contains 61 tests.
+- Second comment pass: every test now explains the rule it verifies.

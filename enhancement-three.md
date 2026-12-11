@@ -60,3 +60,4 @@ Several practical lessons emerged. The stale-object problem was invisible while 
 - Changed blank database path overrides to be ignored.
 - Renamed the test variable for clarity.
 - The test suite now contains 61 tests.
+- Added a comment to every test explaining the rule it verifies, and reviewed all comments for technical and non-technical readers.
