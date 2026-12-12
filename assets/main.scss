@@ -1,0 +1,21 @@
+---
+---
+
+// Theme variables must be set before the import so they replace minima's defaults.
+$brand-color: #1f5f8b;      // links and accents: a muted blue reads as professional
+$content-width: 900px;
+
+@import "minima";
+
+// Give section headings an accent line so long pages are easier to scan.
+.page-content h2 {
+  border-left: 4px solid $brand-color;
+  padding-left: 0.6rem;
+  margin-top: 2rem;
+}
+
+// Light borders make Markdown tables readable.
+.page-content table { border-collapse: collapse; }
+.page-content th, .page-content td { border: 1px solid #ddd; padding: 0.4rem 0.7rem; }
+.page-content th { background: #f3f6f9; }
+
