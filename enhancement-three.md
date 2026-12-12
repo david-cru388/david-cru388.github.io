@@ -1,7 +1,9 @@
 ---
 layout: page
-title: "Enhancement Three: Databases"
+title: "Enhancement Three"
 ---
+
+**Category: Databases**
 
 This enhancement adds SQLite persistence for rescue animals while keeping storage behind the repository interface. Database constraints, transactions, and parameterized queries protect stored data and preserve consistency.
 

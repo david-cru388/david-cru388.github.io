@@ -1,7 +1,9 @@
 ---
 layout: page
-title: "Enhancement One: Software Design and Engineering"
+title: "Enhancement One"
 ---
+
+**Category: Software Design and Engineering**
 
 This enhancement restructures the original console program into layered, typed, and validated components. It introduces a repository interface and a service layer so application rules are separated from the menu and storage.
 

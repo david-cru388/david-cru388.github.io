@@ -1,7 +1,9 @@
 ---
 layout: page
-title: "Enhancement Two: Algorithms and Data Structures"
+title: "Enhancement Two"
 ---
+
+**Category: Algorithms and Data Structures**
 
 This enhancement adds indexed lookup while retaining the original list repository as an O(n) baseline. It also makes the available-animal report deterministic and runs shared service tests against every repository.
 
