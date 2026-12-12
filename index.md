@@ -10,7 +10,7 @@ Welcome to my CS 499 ePortfolio. This portfolio presents the Grazioso Salvare Re
 - [Enhancement Two](enhancement-two.md)
 - [Enhancement Three](enhancement-three.md)
 
-# Professional Self-Assessment
+## Professional Self-Assessment
 
 I enrolled at Southern New Hampshire University in February 2022 and completed an Associate of Science in Computer Science in April 2024. I started the Bachelor of Science program in September 2024 and am on track to graduate in early 2027. I currently work for Amazon as an IT Support Associate II where I troubleshoot warehouse computer equipment and peripherals, as well as some network infrastructure troubleshooting. During my time at SNHU, my professional goal has shifted from pure software engineering to a more hybrid approach that also includes IT infrastructure and data-center roles that build directly on the warehouse equipment troubleshooting, network troubleshooting, and day to day ticketing work I already perform.
 
