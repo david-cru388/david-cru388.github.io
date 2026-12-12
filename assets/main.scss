@@ -47,3 +47,9 @@ $brand-color: #1f5f8b;       // (already there)
   background: #f3f6f9;
   border-top-color: $brand-color;   // the theme's thin top bar, now in your accent color
 }
+
+// Visited links keep the same blue: the theme's darker visited shade looks
+// almost black and makes the links seem inconsistent.
+.page-content a:visited {
+  color: $brand-color;
+}
