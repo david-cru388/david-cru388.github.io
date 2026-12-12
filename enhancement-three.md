@@ -28,14 +28,14 @@ This enhancement adds SQLite persistence for rescue animals while keeping storag
 - **Outcome 4:** SQLite, JDBC, transactions, and parameterized integration tests demonstrate database technologies and practices.
 - **Outcome 5:** prepared statements, schema constraints, rollback, plain user-facing errors, and ignoring local database files provide defense in depth.
 
-## Narrative (as submitted)
-[Download the Milestone Four narrative (Word)](assets/narratives/Milestone_Four_Narrative_David_Cruz.docx)
+## Enhancement Narrative
+[Download the Milestone Four narrative Word document as submitted(.docx)](assets/narratives/Milestone_Four_Narrative_David_Cruz.docx)
 
-### Briefly describe the artifact
+### About the Artifact
 
 I chose this artifact for the database solutions category because the original program had no data persistence, and all data disappeared on program exit. The schema of the original program treated nearly every field as a String with no unique identity and a vague date format, and no input validation that prevented invalid records, aside from the validation in the selection menu. A Java Database implementation built on that design, specifically an implementation that concatenated user input into SQL would have been open to SQL injection. Due to this, a clear opportunity to improve the database design was taken advantage of.
 
-### Describe the enhancement
+### What I Changed and Why
 
 The primary enhancement is a new schema.sql resource and a SqliteAnimalRepository that implements the AnimalRepository interface. In the schema, a shared animal table holds common fields using inheritance with CHECK constraints for type, gender, name length, age, weight ranges that differ by type, a real ISO date, and a reserved flag. Dog and monkey tables hold type-specific fields and use the animal id as both primary key and foreign key. Lookup tables enforce valid training statuses and monkey species through foreign keys training_status_id and species_id. Column names include units (weight_lb, age_years, tail_length_in). There is no UNIQUE constraint on name, which was determined in the project proposal that names are not unique, and the animal id is the identity.
 
@@ -43,11 +43,11 @@ SqliteAnimalRepository uses prepared statements for every query. It also enables
 
 App now constructs SqliteAnimalRepository, and seed data is only inserted when the database is empty. ConsoleMenu catches RepositoryException on every operation and prints a plain message. Startup failures also produce a plain message with no stack traces or SQL visible to the user. Also, the .db file is listed in .gitignore so real data never enters the public repository. For the matter of testing, the service test suite now runs against all three repositories: in-memory, HashMap, and SQLite. A number of additional SQLite-specific tests cover full round-trip data persistence, case and space-insensitive name lookup, reserve rules, data survival across reopen, rejection of existing saved data, an SQL injection-style name that is stored and matched literally, and transaction rollback, raising the test count from 39 to 54.
 
-### Course outcomes addressed
+### Outcomes Demonstrated
 
 I planned to address outcomes 3, 4, and 5 with this enhancement, which has been demonstrated with this database. Outcome 3 is shown by the normalized class-table design, the choice of lookup tables over inline CHECK lists, and treating the database as the source of truth rather than caching into the earlier HashMap implementation. Outcome 4 is evidenced by the use of SQL, Java Database Connectivity, SQLite, transactions, and parameterized integration tests. Outcome 5 is supported by parameterized queries which was proven by the injection-style test, database constraints as a second validation layer, transactions that preserve integrity, plain error messages that hide SQL details, and exclusion of the data file from version control. Certain planned enhancements were pushed to next week because of the time available. For example, there is no log file and no fingerprint duplicate index.
 
-### Reflect on the enhancement
+### Reflection
 
 Several practical lessons emerged. The stale-object problem was invisible while the service edited the same in-memory instance. When the database switch was made, it made this issue visible because the same test suite ran against the new repository. An injection-style name that passes the ASCII allow-list is stopped solely by the prepared statement. An SQLite lesson learned was that foreign keys are off by default, and in-memory databases do not share state across connections, so the tests use temporary files. Overall, the process showed that a clean repository interface makes a persistence layer a contained change. Also, the order of operations is very important and becomes critical once writes are permanent. Finally, running existing tests against the new implementation was a great and effective way to surface mismatches between memory and disk behavior.
 
