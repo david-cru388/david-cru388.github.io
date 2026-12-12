@@ -1,7 +1,14 @@
 ---
 layout: page
-title: Home
+title: Welcome
 ---
+
+Welcome to my CS 499 ePortfolio. This portfolio presents the Grazioso Salvare Rescue Animal System, originally developed for IT-145 and enhanced as my capstone artifact. The pages below introduce the code review and each of the three enhancements.
+
+- [Code Review](code-review.md)
+- [Enhancement One](enhancement-one.md)
+- [Enhancement Two](enhancement-two.md)
+- [Enhancement Three](enhancement-three.md)
 
 # Professional Self-Assessment
 
@@ -48,12 +55,3 @@ The pages that follow present this progression in site order. The Code Review pa
 - Enhancement Three: Databases shows how persistent storage with constraints and transactions protects data integrity after the program exits, demonstrating outcomes 3, 4, and 5.
 
 Each enhancement page links to both the original and enhanced code on GitHub and includes the narrative. Across the three pages all five course outcomes are covered.
-
-
-# Welcome
-Welcome to my CS 499 ePortfolio. This portfolio presents the Grazioso Salvare Rescue Animal System, originally developed for IT-145 and enhanced as my capstone artifact. The pages below introduce the code review and each of the three enhancements.
-
-- [Code Review](code-review.md)
-- [Enhancement One](enhancement-one.md)
-- [Enhancement Two](enhancement-two.md)
-- [Enhancement Three](enhancement-three.md)
