@@ -63,3 +63,4 @@ The biggest personal challenge was simply getting back into coding with Java and
 - Added `MonkeyTest`.
 - Added the README and before-and-after diagram.
 - The test suite now contains 61 tests.
+- Second comment pass: every test now explains the rule it verifies.
