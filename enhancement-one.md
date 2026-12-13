@@ -35,7 +35,7 @@ This enhancement restructures the original console program into layered, typed, 
 ![Before and after architecture: one Driver class with mixed responsibilities versus layered application packages](assets/enhancement_1_architecture_before_after.png)
 
 ## Enhancement Narrative
-[Download the Milestone Two narrative Word document (.docx)](assets/narratives/Milestone_Two_Narrative_David_Cruz.docx)
+[Download the Milestone Two narrative Word document as submitted (.docx)](assets/narratives/Milestone_Two_Narrative_David_Cruz.docx)
 
 ### About the Artifact
 
