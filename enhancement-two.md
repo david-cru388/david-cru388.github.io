@@ -9,11 +9,11 @@ This enhancement adds indexed lookup while retaining the original list repositor
 
 ## Code
 
-> - [Original IT-145 program](https://github.com/david-cru388/CS-499-Grazioso/tree/main/original)
-> - [Enhanced Maven project](https://github.com/david-cru388/CS-499-Grazioso/tree/main/enhanced)
-> - [HashMap repository with ID and name indexes](https://github.com/david-cru388/CS-499-Grazioso/blob/main/enhanced/src/main/java/io/github/davidcru388/grazioso/repository/HashMapAnimalRepository.java)
-> - [Available-animal sorting in RescueAnimalService](https://github.com/david-cru388/CS-499-Grazioso/blob/main/enhanced/src/main/java/io/github/davidcru388/grazioso/service/RescueAnimalService.java)
-> - [Shared service tests for all repositories](https://github.com/david-cru388/CS-499-Grazioso/blob/main/enhanced/src/test/java/io/github/davidcru388/grazioso/service/RescueAnimalServiceTest.java)
+> [Original IT-145 program](https://github.com/david-cru388/CS-499-Grazioso/tree/main/original)  
+> [Enhanced Maven project](https://github.com/david-cru388/CS-499-Grazioso/tree/main/enhanced)  
+> [HashMap repository with ID and name indexes](https://github.com/david-cru388/CS-499-Grazioso/blob/main/enhanced/src/main/java/io/github/davidcru388/grazioso/repository/HashMapAnimalRepository.java)  
+> [Available-animal sorting in RescueAnimalService](https://github.com/david-cru388/CS-499-Grazioso/blob/main/enhanced/src/main/java/io/github/davidcru388/grazioso/service/RescueAnimalService.java)  
+> [Shared service tests for all repositories](https://github.com/david-cru388/CS-499-Grazioso/blob/main/enhanced/src/test/java/io/github/davidcru388/grazioso/service/RescueAnimalServiceTest.java)  
 
 ## What changed
 

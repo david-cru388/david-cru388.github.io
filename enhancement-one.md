@@ -9,12 +9,12 @@ This enhancement restructures the original console program into layered, typed, 
 
 ## Code
 
-> - [Original IT-145 program](https://github.com/david-cru388/CS-499-Grazioso/tree/main/original)
-> - [Enhanced Maven project](https://github.com/david-cru388/CS-499-Grazioso/tree/main/enhanced)
-> - [Enhanced console menu](https://github.com/david-cru388/CS-499-Grazioso/blob/main/enhanced/src/main/java/io/github/davidcru388/grazioso/ui/ConsoleMenu.java)
-> - [Animal service and reservation rules](https://github.com/david-cru388/CS-499-Grazioso/blob/main/enhanced/src/main/java/io/github/davidcru388/grazioso/service/RescueAnimalService.java)
-> - [Input allowlist and parsing](https://github.com/david-cru388/CS-499-Grazioso/blob/main/enhanced/src/main/java/io/github/davidcru388/grazioso/validation/InputValidator.java)
-> - [Validated animal model](https://github.com/david-cru388/CS-499-Grazioso/blob/main/enhanced/src/main/java/io/github/davidcru388/grazioso/model/RescueAnimal.java)
+> [Original IT-145 program](https://github.com/david-cru388/CS-499-Grazioso/tree/main/original)  
+> [Enhanced Maven project](https://github.com/david-cru388/CS-499-Grazioso/tree/main/enhanced)  
+> [Enhanced console menu](https://github.com/david-cru388/CS-499-Grazioso/blob/main/enhanced/src/main/java/io/github/davidcru388/grazioso/ui/ConsoleMenu.java)  
+> [Animal service and reservation rules](https://github.com/david-cru388/CS-499-Grazioso/blob/main/enhanced/src/main/java/io/github/davidcru388/grazioso/service/RescueAnimalService.java)  
+> [Input allowlist and parsing](https://github.com/david-cru388/CS-499-Grazioso/blob/main/enhanced/src/main/java/io/github/davidcru388/grazioso/validation/InputValidator.java)  
+> [Validated animal model](https://github.com/david-cru388/CS-499-Grazioso/blob/main/enhanced/src/main/java/io/github/davidcru388/grazioso/model/RescueAnimal.java)  
 
 ## What changed
 
