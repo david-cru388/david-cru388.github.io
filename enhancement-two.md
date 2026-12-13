@@ -9,11 +9,11 @@ This enhancement adds indexed lookup while retaining the original list repositor
 
 ## Code
 
-> [Original IT-145 program](https://github.com/david-cru388/CS-499-Grazioso/tree/main/original)  
-> [Enhanced Maven project](https://github.com/david-cru388/CS-499-Grazioso/tree/main/enhanced)  
-> [HashMap repository with ID and name indexes](https://github.com/david-cru388/CS-499-Grazioso/blob/main/enhanced/src/main/java/io/github/davidcru388/grazioso/repository/HashMapAnimalRepository.java)  
-> [Available-animal sorting in RescueAnimalService](https://github.com/david-cru388/CS-499-Grazioso/blob/main/enhanced/src/main/java/io/github/davidcru388/grazioso/service/RescueAnimalService.java)  
-> [Shared service tests for all repositories](https://github.com/david-cru388/CS-499-Grazioso/blob/main/enhanced/src/test/java/io/github/davidcru388/grazioso/service/RescueAnimalServiceTest.java)  
+> **[Original IT-145 program](https://github.com/david-cru388/CS-499-Grazioso/tree/main/original)**  
+> **[Enhanced Maven project](https://github.com/david-cru388/CS-499-Grazioso/tree/main/enhanced)**  
+> **[HashMap repository with ID and name indexes](https://github.com/david-cru388/CS-499-Grazioso/blob/main/enhanced/src/main/java/io/github/davidcru388/grazioso/repository/HashMapAnimalRepository.java)**  
+> **[Available-animal sorting in RescueAnimalService](https://github.com/david-cru388/CS-499-Grazioso/blob/main/enhanced/src/main/java/io/github/davidcru388/grazioso/service/RescueAnimalService.java)**  
+> **[Shared service tests for all repositories](https://github.com/david-cru388/CS-499-Grazioso/blob/main/enhanced/src/test/java/io/github/davidcru388/grazioso/service/RescueAnimalServiceTest.java)**  
 
 ## What changed
 
@@ -26,7 +26,7 @@ This enhancement adds indexed lookup while retaining the original list repositor
 
 | Operation | Original (ArrayList scans) | Enhanced (HashMap indexes) |
 |---|---|---|
-| Find by ID | O(n) | O(1) average |
+| Find by ID | N/A | O(1) average |
 | Find by name | O(n), first match only | O(1) average + m matches |
 | Intake | O(n) duplicate-name scan | O(1) average |
 | Reserve | O(n) scan | O(1) average |

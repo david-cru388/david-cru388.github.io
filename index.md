@@ -3,7 +3,7 @@ layout: page
 title: Welcome
 ---
 
-Welcome to my CS 499 ePortfolio. This portfolio presents the Grazioso Salvare Rescue Animal System, originally developed for IT-145 and enhanced as my capstone artifact. The pages below introduce the code review and each of the three enhancements.
+Welcome to my CS 499 ePortfolio. This portfolio presents the Grazioso Salvare Rescue Animal System, originally developed for IT-145 and enhanced as my capstone artifact. The pages in the menu above introduce the code review and each of the three enhancements.
 
 
 
