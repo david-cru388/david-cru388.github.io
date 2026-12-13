@@ -5,7 +5,7 @@ title: Code Review
 
 This video is a code review that shows the Grazioso Salvare Rescue Animal System code before any enhancements were made, and then presents the planned enhancements that were made throughout it's development
 
-**Code review video:** [Watch the code review video](https://youtu.be/n5MNTLboHog)
+> **Code review video:** **[Watch the code review video](https://youtu.be/n5MNTLboHog)**
 
 ## The original program
 

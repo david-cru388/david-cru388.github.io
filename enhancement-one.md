@@ -38,7 +38,7 @@ This enhancement restructures the original console program into layered, typed, 
 
 
 ## Enhancement Narrative
-[Download the Milestone Two narrative Word document as submitted (.docx)](assets/narratives/Milestone_Two_Narrative_David_Cruz.docx)
+> **[Download the Milestone Two narrative Word document as submitted (.docx)](assets/narratives/Milestone_Two_Narrative_David_Cruz.docx)**
 
 ---
 
