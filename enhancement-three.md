@@ -22,6 +22,10 @@ This enhancement adds SQLite persistence for rescue animals while keeping storag
 - Added an atomic conditional database update for reservations.
 - Configured the database path externally and seed sample animals only when the database is empty.
 
+## Database design
+
+![Entity-relationship diagram: the animal table links to dog and monkey detail tables and to the training status and monkey species lookup tables](assets/enhancement_3_er_diagram.png)
+
 ## Course outcomes
 
 - **Outcome 3:** normalized shared and subtype tables with lookup tables and repository-backed persistence.

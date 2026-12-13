@@ -22,6 +22,19 @@ This enhancement adds indexed lookup while retaining the original list repositor
 - Sorted available animals by case-insensitive name and then ID in O(k log k) time.
 - Parameterized the service tests to run against each repository implementation.
 
+## Complexity comparison
+
+| Operation | Original (ArrayList scans) | Enhanced (HashMap indexes) |
+|---|---|---|
+| Find by ID | O(n) | O(1) average |
+| Find by name | O(n), first match only | O(1) average + m matches |
+| Intake | O(n) duplicate-name scan | O(1) average |
+| Reserve | O(n) scan | O(1) average |
+| List all | O(n) | O(n) |
+| Available report | O(n), unsorted | O(n) filter + O(k log k) sort |
+
+*n = all animals, m = animals sharing a name, k = available animals.*
+
 ## Course outcomes
 
 - **Outcome 2:** documented complexity analysis compares O(n) scans, O(1) average indexed lookups, and O(k log k) sorting.
