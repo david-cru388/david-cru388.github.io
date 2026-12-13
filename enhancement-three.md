@@ -9,11 +9,11 @@ This enhancement adds SQLite persistence for rescue animals while keeping storag
 
 ## Code
 
-- [Original IT-145 program](https://github.com/david-cru388/CS-499-Grazioso/tree/main/original)
-- [Enhanced Maven project](https://github.com/david-cru388/CS-499-Grazioso/tree/main/enhanced)
-- [SQLite schema and constraints](https://github.com/david-cru388/CS-499-Grazioso/blob/main/enhanced/src/main/resources/schema.sql)
-- [SQLite animal repository](https://github.com/david-cru388/CS-499-Grazioso/blob/main/enhanced/src/main/java/io/github/davidcru388/grazioso/repository/SqliteAnimalRepository.java)
-- [SQLite persistence and integrity tests](https://github.com/david-cru388/CS-499-Grazioso/blob/main/enhanced/src/test/java/io/github/davidcru388/grazioso/repository/SqliteAnimalRepositoryTest.java)
+> - [Original IT-145 program](https://github.com/david-cru388/CS-499-Grazioso/tree/main/original)
+> - [Enhanced Maven project](https://github.com/david-cru388/CS-499-Grazioso/tree/main/enhanced)
+> - [SQLite schema and constraints](https://github.com/david-cru388/CS-499-Grazioso/blob/main/enhanced/src/main/resources/schema.sql)
+> - [SQLite animal repository](https://github.com/david-cru388/CS-499-Grazioso/blob/main/enhanced/src/main/java/io/github/davidcru388/grazioso/repository/SqliteAnimalRepository.java)
+> - [SQLite persistence and integrity tests](https://github.com/david-cru388/CS-499-Grazioso/blob/main/enhanced/src/test/java/io/github/davidcru388/grazioso/repository/SqliteAnimalRepositoryTest.java)
 
 ## What changed
 
