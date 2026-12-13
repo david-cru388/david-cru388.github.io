@@ -19,7 +19,7 @@ In CS-250 Software Development Lifecycle, I completed a Sprint Retrospective and
 
 CS-255 System Analysis and Design required a Business Requirements Document and a System Design Document for the DriverPass client, as well as use-case and activity diagrams that translated business needs into technical requirements a non-developer could still follow. In CS-230 Operating Platforms, I created a design document for The Gaming Room that opened with an executive summary, included a domain model, and evaluated platform recommendations for a non-technical client. In CS-340 Client/Server Development, I created an interactive dashboard for the Grazioso Salvare client that included filters, breed chart, location map, and a README with screenshots so other developers could reuse the CRUD module. In this capstone, the code-review video, three milestone narratives, README document, Big-O table, and architecture diagrams give readers the details they need.
 
-## Data Structures and Algorithms
+### Data Structures and Algorithms
 
 In CS-300 (Data Structures and Algorithms), I compared a vector, a hash table, and a binary search tree through runtime analysis and pseudocode. I selected the hash table because it provides O(1) average-case insert, search, and delete, and I paired it with a vector sorted by quicksort for the printed report. The same approach was used in the capstone when O(n) linear scans were replaced by HashMap lookups for animal ID and normalized name.
 
