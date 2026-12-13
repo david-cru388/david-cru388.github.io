@@ -17,6 +17,11 @@ $brand-color: #1f5f8b;       //soft blue
   margin-top: 4rem;
 }
 
+// A larger site title 
+.site-title {
+  font-size: 32px;      
+}
+
 // Light borders make Markdown tables readable.
 .page-content table { border-collapse: collapse; }
 .page-content th, .page-content td { border: 1px solid #ddd; padding: 0.4rem 0.7rem; }
