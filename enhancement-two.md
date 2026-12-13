@@ -26,7 +26,7 @@ This enhancement adds indexed lookup while retaining the original list repositor
 
 | Operation | Original (ArrayList scans) | Enhanced (HashMap indexes) |
 |---|---|---|
-| Find by ID | N/A | O(1) average |
+| Find by ID | N/A (no IDs) | O(1) average |
 | Find by name | O(n), first match only | O(1) average + m matches |
 | Intake | O(n) duplicate-name scan | O(1) average |
 | Reserve | O(n) scan | O(1) average |
