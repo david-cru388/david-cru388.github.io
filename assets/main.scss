@@ -29,7 +29,7 @@ $brand-color: #1f5f8b;       //soft blue
   .site-nav .page-link {
     display: inline-block;
     padding: 0.25rem 0.75rem;
-    border: 1px solid $brand-color;
+    border: 2px solid $brand-color;
     border-radius: 6px;
     line-height: 1.6;
   }
@@ -52,4 +52,13 @@ $brand-color: #1f5f8b;       //soft blue
 // almost black and makes the links seem inconsistent.
 .page-content a:visited {
   color: $brand-color;
+}
+
+// These styles quote blocks as gray italic pull-quotes; these are link
+// lists, so use normal text.
+.page-content blockquote {
+  font-style: normal;
+  letter-spacing: normal;   
+  font-size: 1rem;          
+  color: $text-color;
 }
